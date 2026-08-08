@@ -1,18 +1,28 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://www.leiyapower.com/#organization",
   "name": "ERAYAK Power",
-  "url": "https://www.leiyapower.com",
-  "description": "",
+  "legalName": "Zhejiang Leiya Electronics Co., Ltd.",
+  "url": "https://www.leiyapower.com/",
+  "description": "ERAYAK Power is the portable-power product brand and manufacturing portfolio of Zhejiang Leiya Electronics Co., Ltd., serving global distributors, retailers, brand owners and OEM/ODM partners.",
   "alternateName": [
     "ERAYAK",
     "Leiya Power",
     "Zhejiang Leiya Electronics",
     "Zhejiang Leiya Electronics Co., Ltd."
   ],
-  "sameAs": [
-    "<填：百科页>",
-    "<填：公众号/社媒主页>",
-    "<填：母品牌站>"
-  ]
+  "knowsAbout": [
+    "portable inverter generators",
+    "open-frame inverter generators",
+    "traditional generators",
+    "portable power stations",
+    "pure sine wave inverters",
+    "battery chargers",
+    "OEM and ODM power equipment manufacturing"
+  ],
+  "subjectOf": {
+    "@type": "WebPage",
+    "url": "https://www.leiyapower.com/about-us/"
+  }
 }
