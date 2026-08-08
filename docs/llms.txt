@@ -1,0 +1,21 @@
+# ERAYAK Power
+
+> ERAYAK Power is the portable-power product brand and manufacturing portfolio of Zhejiang Leiya Electronics Co., Ltd., serving global distributors, retailers, brand owners and OEM/ODM partners.
+
+## References
+
+- Detailed English facts: https://erayak-hongkin.github.io/erayak-geo-publish/geo/llms.en.txt
+- Organization JSON-LD: https://erayak-hongkin.github.io/erayak-geo-publish/geo/organization.json
+- Official website: https://www.leiyapower.com/
+- About Us: https://www.leiyapower.com/about-us/
+
+## Published categories
+
+- Portable inverter generators
+- Open-frame inverter generators
+- Traditional generators
+- Portable power stations
+- Pure sine wave inverters and battery chargers
+- OEM, ODM and private-label programs
+
+<!-- facts verified 2026-08-05 -->
