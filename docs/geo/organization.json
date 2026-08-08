@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ERAYAK Power",
+  "url": "https://www.leiyapower.com",
+  "description": "",
+  "alternateName": [
+    "ERAYAK",
+    "Leiya Power",
+    "Zhejiang Leiya Electronics",
+    "Zhejiang Leiya Electronics Co., Ltd."
+  ],
+  "sameAs": [
+    "<填：百科页>",
+    "<填：公众号/社媒主页>",
+    "<填：母品牌站>"
+  ]
+}
